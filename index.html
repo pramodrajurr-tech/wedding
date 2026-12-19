@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<title>Ningaraja & Lakshmi — Wedding Invitation</title>
+<meta name="description" content="With the blessings of our elders, we invite you to the wedding of Ningaraja and Lakshmi (Bhagyashree), 26 December 2026, Kukanur, Koppal.">
+<meta property="og:title" content="Ningaraja & Lakshmi — Wedding Invitation">
+<meta property="og:description" content="26 December 2026 · 12:58 PM · Magaji Mangala Bhavana, Kukanur">
+<meta name="theme-color" content="#2e0a14">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,500&family=Manrope:wght@400;600&family=Noto+Serif+Kannada:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#2e0a14;--maroon:#5a1224;--gold:#c9993f;--ivory:#f8f1e4;--sand:#efe3cd;--ink:#3a0f1c;--muted:#7d6256}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Manrope","Noto Serif Kannada",sans-serif;line-height:1.7;text-align:center}
+body.lock{overflow:hidden}
+[hidden]{display:none!important}
+[data-lang=kn] .en,[data-lang=en] .kn{display:none}
+.kn{font-family:"Noto Serif Kannada",serif}
+.disp{font-family:"Bodoni Moda","Noto Serif Kannada",serif;font-weight:500}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* ---------- intro ---------- */
+#intro{position:fixed;inset:0;z-index:50;background:var(--deep);overflow:hidden;transition:opacity .9s ease}
+#intro.done{opacity:0;pointer-events:none}
+.layer{position:absolute;inset:0}
+.scene{background:radial-gradient(ellipse at 50% 30%,#fffaf0,var(--sand));display:flex;align-items:center;justify-content:center}
+.archbox{width:min(86vw,380px);height:min(82vh,620px);border:2px solid var(--gold);border-radius:200px 200px 0 0;padding:20% 22px 0;display:flex;flex-direction:column;align-items:center;opacity:0;transition:opacity 1.4s ease .8s;background:linear-gradient(#fffdf7,#f6ead3)}
+.cur-open .archbox{opacity:1}
+.archbox .sk{font-size:clamp(1.5rem,6vw,2rem);color:var(--maroon);margin:18px 0 6px}
+.archbox small{color:var(--muted)}
+.cur{width:50%;background:repeating-linear-gradient(90deg,#6e1428 0,#a52b47 18px,#6a1226 38px,#8c2039 56px);box-shadow:inset 0 0 60px rgba(0,0,0,.35);transition:transform 2.2s cubic-bezier(.65,0,.25,1)}
+.cur.l{left:0}.cur.r{left:50%}
+.cur-open .cur.l{transform:translateX(-96%)}.cur-open .cur.r{transform:translateX(96%)}
+.door{width:50%;background:#3b1018;border:1px solid #5b2230;transition:transform 1.9s cubic-bezier(.7,0,.3,1)}
+.door.l{left:0}.door.r{left:50%}
+.door::before{content:"";position:absolute;inset:8% 9% 6%;border:2px solid var(--gold);border-radius:160px 160px 4px 4px;background:radial-gradient(circle,rgba(201,153,63,.45) 0 1.5px,transparent 2.5px) 0 0/20px 20px,linear-gradient(#4a1623,#2e0a14);opacity:.95}
+.door::after{content:"";position:absolute;top:52%;width:34px;height:34px;border-radius:50%;border:4px solid var(--gold);background:radial-gradient(#e7c26a,#8a6420)}
+.door.l::after{right:14px}.door.r::after{left:14px}
+.doors-open .door.l{transform:translateX(-100%)}.doors-open .door.r{transform:translateX(100%)}
+.strand{position:absolute;top:0;width:30px;height:58%;background:radial-gradient(circle,#f6a413 0 8px,#d9700b 9px 12px,transparent 13px) 0 0/30px 30px repeat-y;z-index:2}
+.door.l .strand{right:2px}.door.r .strand{left:2px}
+.gate{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:var(--ivory);z-index:5;pointer-events:none;transition:opacity .8s}
+.gate>*{pointer-events:auto}
+.doors-open .gate{opacity:0;pointer-events:none}
+.gate h1{margin:0;font-size:clamp(2.2rem,8vw,4rem);line-height:1.2;text-shadow:0 2px 14px #000}
+.gate h1 i{display:block}
+.gate p{margin:0;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#e6cf9a}
+.cta{background:var(--ivory);color:var(--maroon);border:0;padding:12px 26px;border-radius:2px;font-weight:600}
+.cta.dk{background:var(--maroon);color:var(--ivory)}
+.skip{position:absolute;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:6;background:rgba(0,0,0,.35);color:#fff;border:1px solid #ffffff55;padding:6px 14px;font-size:.8rem}
+#go{margin-top:20px}
+#music{position:fixed;right:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);z-index:60;background:var(--ivory);border:1px solid var(--line,#d9c29a);border-radius:20px;padding:6px 14px;font-size:.8rem;color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.25)}
+#intro:not(.cur-open) #go{visibility:hidden}
+#intro .skip{bottom:calc(env(safe-area-inset-bottom,0px) + 60px)}
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 10px) 20px 10px;background:rgba(248,241,228,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e3d3b4}
+header .brand{font-style:italic;font-size:1.1rem;color:var(--maroon)}
+header nav{display:flex;gap:22px;font-size:.85rem}
+header a{color:var(--ink);text-decoration:none}
+header button{background:none;border:0;font-size:.82rem;color:var(--ink);padding:4px 8px}
+@media(max-width:620px){header nav{display:none}}
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;padding:80px 24px 90px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.hero::before{content:"";position:absolute;left:50%;top:40px;bottom:0;width:min(78vw,520px);transform:translateX(-50%);border:1px solid var(--gold);border-bottom:0;border-radius:300px 300px 0 0;opacity:.6}
+.hero .in{position:relative;max-width:560px;z-index:2}
+.corner{position:absolute;width:min(46vw,400px);z-index:1;pointer-events:none}
+.corner.tr{top:-20px;right:-30px}
+.corner.bl{bottom:-30px;left:-40px;transform:rotate(180deg)}
+.om{font-size:2.2rem;color:var(--gold);line-height:1}
+.hero h2{margin:6px 0;font-size:clamp(2.4rem,9vw,4.6rem);line-height:1.2;color:var(--maroon)}
+.amp{font-size:1.8rem;color:var(--gold);font-style:italic}
+.par{color:var(--muted);font-size:.9rem;margin:0}
+.intro-t{color:var(--muted);font-size:.95rem;margin:14px 0}
+.dt{font-size:1.3rem;margin-top:22px;color:var(--maroon)}
+.scrollhint{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:18px;display:block}
+/* ---------- countdown ---------- */
+.dark{background:var(--maroon);color:var(--ivory);padding:96px 22px;position:relative}
+.dark h3{margin:0 0 10px;font-size:clamp(2rem,7vw,3.6rem);line-height:1.25;font-weight:500}
+.dark h3 i{display:block}
+.dark p{color:#e6cf9a;margin:6px 0}
+.count{display:flex;justify-content:center;gap:clamp(10px,3vw,30px);margin:34px 0 10px}
+.count div{min-width:64px}
+.count b{display:block;font-family:"Bodoni Moda",serif;font-weight:500;font-size:clamp(2.4rem,9vw,4.4rem);line-height:1.1}
+.count span{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#d9b97a}
+.when{margin:34px auto 0;max-width:720px;display:grid;gap:0;border-top:1px solid #ffffff33;border-bottom:1px solid #ffffff33}
+@media(min-width:620px){.when{grid-template-columns:1fr 1fr}.when div+div{border-left:1px solid #ffffff33}}
+.when div{padding:18px 10px}
+.when small{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#d9b97a}
+.when strong{font-family:"Bodoni Moda",serif;font-weight:500;font-size:1.6rem}
+.when em{display:block;font-style:normal;font-size:.8rem;color:#e6cf9a}
+.ghost{margin-top:30px;background:none;color:var(--ivory);border:1px solid #ffffff77;padding:11px 26px}
+/* ---------- venue ---------- */
+.venue{padding:90px 22px;display:grid;gap:36px;max-width:1000px;margin:0 auto;align-items:center}
+@media(min-width:800px){.venue{grid-template-columns:1fr 1fr;text-align:left}}
+.venue h3{font-size:clamp(2rem,6vw,3.2rem);line-height:1.25;margin:0 0 14px;color:var(--maroon);font-weight:500}
+.venue h4{margin:14px 0 2px;font-size:1.4rem;color:var(--ink)}
+.venue .addr{color:var(--muted);margin:0 0 18px}
+.mapw{border-radius:240px 240px 8px 8px;overflow:hidden;border:1px solid var(--gold);height:min(70vw,420px);background:var(--sand)}
+.mapw iframe{width:100%;height:100%;border:0}
+.note{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+/* ---------- closing ---------- */
+.close{position:relative;background:#ece0c6;padding:110px 22px 90px;overflow:hidden}
+.close h3{font-size:clamp(2rem,7vw,3.6rem);margin:8px 0;line-height:1.25;color:var(--maroon);font-weight:500;position:relative;z-index:2}
+.close p{position:relative;z-index:2;color:var(--muted);margin:8px auto;max-width:520px}
+.close .love{font-size:1.5rem;color:var(--maroon);font-style:italic}
+.close a.tel{display:block;color:var(--ink);text-decoration:none;font-family:"Bodoni Moda",serif;font-size:1.2rem}
+.again{position:relative;z-index:2;margin-top:24px;background:none;border:0;border-bottom:1px solid var(--ink);padding:4px 2px;color:var(--ink)}
+footer{padding:16px;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:var(--ivory)}
+/* ---------- motion ---------- */
+@media(prefers-reduced-motion:no-preference){
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1s ease,transform 1s ease;transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+}
+@media(prefers-reduced-motion:reduce){.door,.cur,.archbox{transition-duration:.01s;transition-delay:0s}}
+</style>
+</head>
+<body data-lang="kn" class="lock">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="mari" viewBox="-50 -50 100 100"></symbol>
+<symbol id="cluster" viewBox="0 0 300 300">
+<g fill="#4f7a3c"><ellipse cx="170" cy="120" rx="16" ry="62" transform="rotate(35 170 120)"/><ellipse cx="120" cy="190" rx="14" ry="56" transform="rotate(-30 120 190)"/><ellipse cx="230" cy="150" rx="13" ry="52" transform="rotate(75 230 150)"/><ellipse cx="80" cy="130" rx="12" ry="46" transform="rotate(-70 80 130)"/></g>
+<use href="#mari" x="150" y="30" width="130" height="130"/>
+<use href="#mari" x="70" y="110" width="110" height="110"/>
+<use href="#mari" x="190" y="150" width="90" height="90"/>
+<use href="#mari" x="20" y="40" width="70" height="70"/>
+<g fill="#fffaf0" stroke="#e6d8b8"><circle cx="40" cy="190" r="8"/><circle cx="62" cy="214" r="7"/><circle cx="255" cy="100" r="7"/><circle cx="230" cy="250" r="8"/><circle cx="130" cy="260" r="6"/></g>
+</symbol>
+</defs>
+</svg>
+
+<!-- Intro: doors → curtains → arch -->
+<div id="intro">
+<div class="layer scene"><div class="archbox">
+<div class="om" style="color:var(--gold);font-size:2rem">ॐ</div>
+<div class="sk disp"><span class="kn">ಸಖಾ ಸಪ್ತಪದಾ ಭವ</span><span class="en">Sakha Saptapada Bhava</span></div>
+<small><span class="kn">“ಏಳು ಹೆಜ್ಜೆಗಳಲ್ಲಿ ನನ್ನ ಸ್ನೇಹಿತನಾಗು.”</span><span class="en">“Take seven steps with me, and be my friend.”</span></small>
+<button class="cta dk" id="go"><span class="kn">ಆಮಂತ್ರಣ ನೋಡಿ →</span><span class="en">Continue to invitation →</span></button>
+</div></div>
+<div class="layer cur l"></div><div class="layer cur r"></div>
+<div class="layer door l"><div class="strand"></div></div><div class="layer door r"><div class="strand"></div></div>
+<div class="layer gate">
+<p><span class="kn">ಶುಭ ವಿವಾಹ ಆಮಂತ್ರಣ</span><span class="en">A wedding invitation</span></p>
+<h1 class="disp"><span class="kn">ಶುಭ <i>ಆರಂಭ.</i></span><span class="en">A beautiful <i>beginning.</i></span></h1>
+<button class="cta" id="open"><span class="kn">ಆಮಂತ್ರಣ ತೆರೆಯಿರಿ →</span><span class="en">Open invitation →</span></button>
+</div>
+<button class="skip" id="skip"><span class="kn">ಬಿಟ್ಟುಬಿಡಿ</span><span class="en">Skip</span></button>
+</div>
+<button id="music" hidden><span class="kn">ಸಂಗೀತ</span><span class="en">Music</span> <b id="mst">off</b></button>
+<audio id="aud" loop preload="none" src="assets/music.mp3"></audio>
+
+<header>
+<span class="brand disp"><span class="kn">ನಿಂಗರಾಜ & ಲಕ್ಷ್ಮೀ</span><span class="en">Ningaraja & Lakshmi</span></span>
+<nav><a href="#wedding"><span class="kn">ವಿವಾಹ</span><span class="en">The wedding</span></a><a href="#venue"><span class="kn">ಸ್ಥಳ</span><span class="en">The venue</span></a></nav>
+<span><button id="lang">English</button><button id="replay">↺ <span class="kn">ಮತ್ತೆ</span><span class="en">Replay</span></button></span>
+</header>
+
+<main>
+<section class="hero" id="top">
+<svg class="corner tr" viewBox="0 0 300 300" aria-hidden="true"><use href="#cluster"/></svg>
+<svg class="corner bl" viewBox="0 0 300 300" aria-hidden="true"><use href="#cluster"/></svg>
+<div class="in">
+<div class="om rv">ॐ</div>
+<p class="intro-t rv" style="--d:.15s"><span class="kn">ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ<br>ಕುಲದೇವತಾ ಅನುಗ್ರಹದಿಂದ ಮತ್ತು ಗುರು-ಹಿರಿಯರ ಆಶೀರ್ವಾದದಿಂದ, ನಾವು ಸಂತೋಷದಿಂದ ನಿಮ್ಮನ್ನು ಆಹ್ವಾನಿಸುತ್ತೇವೆ</span><span class="en">Shri Ganeshaya Namah<br>With the grace of our family deity and the blessings of our elders, we joyfully invite you to the wedding of</span></p>
+<h2 class="disp rv" style="--d:.3s"><span class="kn">ನಿಂಗರಾಜ</span><span class="en">Ningaraja</span></h2>
+<p class="par rv" style="--d:.4s"><span class="kn">ಶ್ರೀಮತಿ ಸರಸ್ವತಿ ಗಂ. ಗಾಳೆಪ್ಪ ವೀರಾಪೂರ ಇವರ ದ್ವಿತೀಯ ಸುಪುತ್ರ<br>ಕುಕನೂರು, ಕೊಪ್ಪಳ</span><span class="en">Second son of Smt. Saraswati and Galeppa Veerapura<br>Kukanur, Koppal</span></p>
+<div class="amp rv" style="--d:.5s">&amp;</div>
+<h2 class="disp rv" style="--d:.6s"><span class="kn">ಲಕ್ಷ್ಮೀ (ಭಾಗ್ಯಶ್ರೀ)</span><span class="en">Lakshmi (Bhagyashree)</span></h2>
+<p class="par rv" style="--d:.7s"><span class="kn">ಶ್ರೀ ನಾಗಪ್ಪ ಗಂ. ಹನುಮಪ್ಪ ಹಂಡೂರ ಇವರ ತೃತೀಯ ಸುಪುತ್ರಿ<br>ಕುಕನೂರು, ಕೊಪ್ಪಳ</span><span class="en">Third daughter of Sri Nagappa Handoor, son of Hanumappa<br>Kukanur, Koppal</span></p>
+<div class="dt disp rv" style="--d:.85s"><span class="kn">ಶನಿವಾರ, ೨೬ ಡಿಸೆಂಬರ್ ೨೦೨೬</span><span class="en">Saturday, 26 December 2026</span></div>
+<a class="scrollhint rv" style="--d:1s;color:var(--muted);text-decoration:none" href="#wedding"><span class="kn">ಸಮಯ ಮತ್ತು ಸ್ಥಳ ↓</span><span class="en">Scroll for timings &amp; venue ↓</span></a>
+</div>
+</section>
+
+<section class="dark" id="wedding">
+<p class="rv"><span class="kn">ಒಂದು ಬಂಧ, ಜೀವನಪೂರ್ತಿ</span><span class="en">One promise. A lifetime together.</span></p>
+<h3 class="disp rv"><span class="kn">ಸುಂದರ ದಿನ. <i>ಅಮರ ಬಂಧ.</i></span><span class="en">A beautiful day. <i>An everlasting bond.</i></span></h3>
+<p class="rv"><span class="kn">ನಿಮ್ಮೊಂದಿಗೆ ಆಚರಿಸಲು ಕ್ಷಣಗಣನೆ.</span><span class="en">Counting the moments until we celebrate with you.</span></p>
+<div class="count rv" id="count">
+<div><b id="d">00</b><span class="kn">ದಿನ</span><span class="en">days</span></div>
+<div><b id="h">00</b><span class="kn">ಗಂಟೆ</span><span class="en">hours</span></div>
+<div><b id="m">00</b><span class="kn">ನಿಮಿಷ</span><span class="en">minutes</span></div>
+<div><b id="s">00</b><span class="kn">ಸೆಕೆಂಡ್</span><span class="en">seconds</span></div>
+</div>
+<p class="disp rv" style="font-size:1.5rem;color:var(--ivory)"><span class="kn">ಶನಿವಾರ, ೨೬ ಡಿಸೆಂಬರ್ ೨೦೨೬</span><span class="en">Saturday, 26 December 2026</span></p>
+<div class="when rv">
+<div><small><span class="kn">ವಿವಾಹ ಮುಹೂರ್ತ</span><span class="en">Muhurta</span></small><strong><span class="kn">ಮಧ್ಯಾಹ್ನ ೧೨:೫೮</span><span class="en">12:58 PM</span></strong><em><span class="kn">ಅಭಿಜಿತ್ ಲಗ್ನ, ಅಕ್ಷತಾರೋಪಣ</span><span class="en">Abhijit Lagna · Akshataropana</span></em></div>
+<div><small><span class="kn">ಪಂಚಾಂಗ</span><span class="en">Panchanga</span></small><strong style="font-size:1.05rem;line-height:1.5"><span class="kn">ಶಾಲಿವಾಹನ ಶಕೆ ೧೯೪೮ · ಪರಭಾವ ಸಂವತ್ಸರ</span><span class="en">Shalivahana Shaka 1948 · Parabhava</span></strong><em><span class="kn">ಮಾರ್ಗಶಿರ ಮಾಸ, ಕೃಷ್ಣ ಪಕ್ಷ</span><span class="en">Margashira Masa · Krishna Paksha</span></em></div>
+</div>
+<button class="ghost" id="cal"><span class="kn">ದಿನಾಂಕ ಉಳಿಸಿ +</span><span class="en">Save the date +</span></button>
+</section>
+
+<section class="venue" id="venue">
+<div class="rv">
+<p class="par"><span class="kn">ನಮ್ಮ ಹೊಸ ಅಧ್ಯಾಯ ಇಲ್ಲಿ ಆರಂಭ</span><span class="en">Where our next chapter begins</span></p>
+<h3 class="disp"><span class="kn">ಒಟ್ಟಿಗೆ ಸೇರುವ <i>ಸ್ಥಳ.</i></span><span class="en">A place to <i>come together.</i></span></h3>
+<h4 class="disp"><span class="kn">ಮಗಜಿ ಮಂಗಲ ಭವನ</span><span class="en">Magaji Mangala Bhavana</span></h4>
+<p class="addr"><span class="kn">ಕೊಪ್ಪಳ ರೋಡ, ಕುಕನೂರು ಪಟ್ಟಣ<br>ತಾ।। ಕುಕನೂರು, ಜಿ।। ಕೊಪ್ಪಳ</span><span class="en">Koppal Road, Kukanur town<br>Taluk Kukanur, District Koppal</span></p>
+<a class="cta dk" style="text-decoration:none;display:inline-block" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Magaji+Mangala+Bhavana+Kukanur+Koppal&travelmode=driving"><span class="kn">ದಾರಿ ತೋರಿಸಿ →</span><span class="en">Get directions →</span></a>
+<span class="note"><span class="kn">ದಾರಿ Google Maps ನಲ್ಲಿ ತೆರೆಯುತ್ತದೆ</span><span class="en">Directions open in Google Maps</span></span>
+</div>
+<div class="rv" style="--d:.2s">
+<div class="mapw"><iframe title="Venue map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Magaji+Mangala+Bhavana+Kukanur+Koppal&amp;z=15&amp;output=embed"></iframe></div>
+<span class="note"><span class="kn">ನಮ್ಮ ಸಂಭ್ರಮಕ್ಕೆ ನಿಮ್ಮ ಪಯಣ</span><span class="en">Your journey to our celebration</span></span>
+</div>
+</section>
+
+<section class="close">
+<svg class="corner tr" viewBox="0 0 300 300" aria-hidden="true"><use href="#cluster"/></svg>
+<svg class="corner bl" viewBox="0 0 300 300" aria-hidden="true"><use href="#cluster"/></svg>
+<p class="par rv"><span class="kn">ನಿಮ್ಮೊಂದಿಗೆ ಸಂತೋಷ ಇಮ್ಮಡಿ</span><span class="en">The joy will be greater with you</span></p>
+<h3 class="disp rv"><span class="kn">ನಿಮ್ಮ ಉಪಸ್ಥಿತಿಯೇ <i>ನಮ್ಮ ಆಶೀರ್ವಾದ.</i></span><span class="en">Your presence is <i>our blessing.</i></span></h3>
+<p class="rv"><span class="kn">ಸ್ನೇಹದಿಂದ ಕರೆಯುವ ಮನಸ್ಸು ನಮ್ಮದು, ಪ್ರೀತಿಯಿಂದ ಬರುವ ಹೊಣೆ ನಿಮ್ಮದು.<br>ಮರೆಯದೇ ಬನ್ನಿ, ತಪ್ಪದೇ ಆಶೀರ್ವದಿಸಿ ಬನ್ನಿ.</span><span class="en">Ours is the joy of inviting you, yours is the kindness of coming.<br>Please do come, and bless the couple.</span></p>
+<p class="love disp rv"><span class="kn">ಎರಡೂ ಕುಟುಂಬಗಳ ಪ್ರೀತಿಯೊಂದಿಗೆ</span><span class="en">With love, both families</span></p>
+<p class="rv"><span class="kn">ಶ್ರೀಮತಿ ಸರಸ್ವತಿ ಗಂ. ಗಾಳೆಪ್ಪ ವೀರಾಪೂರ<br>ಗಾಂಧಿನಗರ ವಾರ್ಡ್ ನಂ–೧೨, ಕುಕನೂರು</span><span class="en">Smt. Saraswati Galeppa Veerapura<br>Gandhinagar Ward No. 12, Kukanur</span></p>
+<div class="rv"><a class="tel" href="tel:+919353840841">93538 40841</a><a class="tel" href="tel:+918618641642">86186 41642</a><a class="tel" href="tel:+919448388013">94483 88013</a></div>
+<p class="rv" style="font-size:.85rem"><span class="kn">ಶ್ರೀ ಮೈಲಾರಲಿಂಗೇಶ್ವರ · ಶ್ರೀ ಹುಲಿಗೆಮ್ಮದೇವಿ · ಶ್ರೀ ಮಾರುತೇಶ್ವರ · ಶ್ರೀ ಗಾಳೆಮ್ಮದೇವಿ ಪ್ರಸನ್ನ</span><span class="en">With the blessings of Sri Mailaralingeshwara, Hulgemma Devi, Sri Marutesh and Galemma Devi</span></p>
+<button class="again rv" id="again"><span class="kn">ಆಮಂತ್ರಣವನ್ನು ಮತ್ತೊಮ್ಮೆ ನೋಡಿ ↺</span><span class="en">Experience the invitation again ↺</span></button>
+</section>
+</main>
+<footer><span class="kn">ಶುಭ ಆರಂಭ, ದೇವರ ಕೃಪೆಯಿಂದ</span><span class="en">A beautiful beginning, by the grace of God</span></footer>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},B=document.body,intro=$('#intro');
+/* marigold flower symbol */
+var m='',i;
+for(i=0;i<14;i++)m+='<ellipse cy="-24" rx="10" ry="22" fill="'+(i%2?'#f6b21a':'#f08c0e')+'" transform="rotate('+i*360/14+')"/>';
+for(i=0;i<10;i++)m+='<ellipse cy="-12" rx="6" ry="12" fill="#e0690a" transform="rotate('+(i*36+18)+')"/>';
+m+='<circle r="6" fill="#a8400a"/>';
+$('#mari').innerHTML=m;
+/* language */
+$('#lang').onclick=function(){var k=B.getAttribute('data-lang')==='kn'?'en':'kn';B.setAttribute('data-lang',k);document.documentElement.lang=k;this.textContent=k==='kn'?'English':'ಕನ್ನಡ';};
+/* music (optional: put assets/music.mp3 next to index.html) */
+var aud=$('#aud'),mb=$('#music'),on=false;
+aud.addEventListener('canplay',function(){mb.hidden=false;});
+aud.addEventListener('error',function(){mb.hidden=true;});
+function setM(v){on=v;$('#mst').textContent=v?'on':'off';if(v){aud.play().catch(function(){on=false;$('#mst').textContent='off';});}else aud.pause();}
+mb.onclick=function(){setM(!on)};
+/* reveal on scroll */
+var items=[].slice.call(document.querySelectorAll('.rv'));
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15}):null;
+function play(){items.forEach(function(e){e.classList.remove('in');if(io){io.unobserve(e.target||e);io.observe(e);}else e.classList.add('in');});}
+/* intro flow: doors, curtains, arch, invitation */
+function finish(){intro.classList.add('done');B.classList.remove('lock');window.scrollTo(0,0);play();setTimeout(function(){if(intro.classList.contains('done'))intro.hidden=true;},1000);}
+$('#open').onclick=function(){aud.load();aud.play().then(function(){on=true;$('#mst').textContent='on';}).catch(function(){});intro.classList.add('doors-open');setTimeout(function(){intro.classList.add('cur-open');},1700);};
+$('#go').onclick=finish;$('#skip').onclick=finish;
+function restart(){window.scrollTo(0,0);intro.hidden=false;intro.classList.remove('doors-open','cur-open');void intro.offsetWidth;intro.classList.remove('done');B.classList.add('lock');items.forEach(function(e){e.classList.remove('in');});}
+$('#replay').onclick=restart;$('#again').onclick=restart;
+/* countdown to 12:58 PM IST, 26 Dec 2026 */
+var t=new Date('2026-12-26T12:58:00+05:30').getTime();
+function tick(){var x=Math.max(0,t-Date.now()),v={d:Math.floor(x/864e5),h:Math.floor(x%864e5/36e5),m:Math.floor(x%36e5/6e4),s:Math.floor(x%6e4/1e3)};for(var k in v)$('#'+k).textContent=String(v[k]).padStart(2,'0');}
+tick();setInterval(tick,1000);
+/* save the date (.ics) */
+$('#cal').onclick=function(){
+var s='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Wedding//EN\r\nBEGIN:VEVENT\r\nUID:ningaraja-lakshmi-2026@wedding\r\nDTSTAMP:20261219T000000Z\r\nDTSTART:20261226T072800Z\r\nDTEND:20261226T092800Z\r\nSUMMARY:Ningaraja & Lakshmi Wedding\r\nLOCATION:Magaji Mangala Bhavana\\, Koppal Road\\, Kukanur\\, Koppal\r\nEND:VEVENT\r\nEND:VCALENDAR';
+var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/calendar'}));a.download='ningaraja-lakshmi-wedding.ics';document.body.appendChild(a);a.click();a.remove();};
+})();
+</script>
+</body>
+</html>
